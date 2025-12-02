@@ -31,15 +31,15 @@ export const AuthProvider = ({ children }) => {
     // Default user that's always available
     const defaultUser = {
       id: 1,
-      email: 'user@example.com',
-      password: 'password',
+      email: '',
+      password: '',
       name: 'Demo User',
       createdAt: '2024-01-01T00:00:00.000Z',
       isDefault: true
     };
     
     // Check if default user already exists in stored users
-    const hasDefaultUser = storedUsers.some(u => u.email === 'user@example.com');
+    const hasDefaultUser = storedUsers.some(u => u.email === '');
     
     if (!hasDefaultUser) {
       // Add default user to the beginning of the array
